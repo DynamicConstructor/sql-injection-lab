@@ -1,5 +1,16 @@
 # SQL Injection: Vulnerable vs Parameterized Queries
 
+### Employer-review enhancement: SQL regression matrix
+
+`defense_matrix.py` compares safe bound queries to a deliberately vulnerable teaching example using temporary fictional SQLite records. Do not expose the vulnerable demonstration to the internet.
+
+```bash
+python defense_matrix.py --json
+python -m unittest discover -s tests -v
+```
+
+**Walkthrough and evidence checklist:** [Employer demonstration](docs/EMPLOYER-DEMO.md). This is an educational demonstration, not a production deployment; manually reproduce the outcomes before claiming independent implementation.
+
 **Start here:** [Technical case study](docs/CASE-STUDY.md) · [Cloud verification](docs/VALIDATION.md) · [Reproducible demonstration](docs/DEMO-EVIDENCE.md)
 
 **Type:** Local educational security lab. **Scope:** Only the temporary in-memory SQLite database created by this repository. No external targets.
